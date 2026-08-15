@@ -1,0 +1,41 @@
+node_modules/
+.expo/
+dist/
+web-build/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+.DS_Store
+*.pem
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Xcode
+ios/build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+local.properties
+
+# CocoaPods
+ios/Pods/
+
+# Metro
+.metro-health-check*
+
+# TypeScript
+*.tsbuildinfo
